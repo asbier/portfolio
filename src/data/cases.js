@@ -33,17 +33,14 @@ export const cases = [
     lightHero: true,
     // Desktop collage keeps the full set; mobile skips WIP / duplicate / decorative stills
     detailImage1: "/images/02_sumup-retail-rebrand/sumup-colour-hierarchy-blurred.webp",
-    detailImage2: "/images/02_sumup-retail-rebrand/sumup-retail-brand-guidelines.webp",
-    detailImage3: "/images/02_sumup-retail-rebrand/sumup-brand-guidelines.webp",
-    detailImage4: "/images/02_sumup-retail-rebrand/sumup-register-leaflet.webp",
-    detailImage5: "/images/02_sumup-retail-rebrand/sumup-packaging-range-blurred.webp",
-    detailImage6: "/images/02_sumup-retail-rebrand/sumup-digital-retail-system.webp",
-    detailImage7: "/images/02_sumup-retail-rebrand/sumup-logo-sky.webp",
+    detailImage2: "/images/02_sumup-retail-rebrand/sumup-register-leaflet.webp",
+    detailImage3: "/images/02_sumup-retail-rebrand/sumup-packaging-range-blurred.webp",
+    detailImage4: "/images/02_sumup-retail-rebrand/sumup-digital-retail-system.webp",
+    detailImage5: "/images/02_sumup-retail-rebrand/sumup-logo-sky.webp",
     detailVideo1: "/images/02_sumup-retail-rebrand/sumup-retail-grid-teaser.mp4",
     detailVideo2: "/images/02_sumup-retail-rebrand/sumup-tag-construction.mp4",
     hideOnMobile: [
       "/images/02_sumup-retail-rebrand/sumup-colour-hierarchy-blurred.webp",
-      "/images/02_sumup-retail-rebrand/sumup-brand-guidelines.webp",
       "/images/02_sumup-retail-rebrand/sumup-logo-sky.webp",
     ],
     // Teaser is header/slider only — not repeated in desktop collage
@@ -56,8 +53,6 @@ export const cases = [
       "/images/02_sumup-retail-rebrand/sumup-digital-retail-system.webp",
     ],
     lightTitleImages: [
-      "/images/02_sumup-retail-rebrand/sumup-retail-brand-guidelines.webp",
-      "/images/02_sumup-retail-rebrand/sumup-brand-guidelines.webp",
       "/images/02_sumup-retail-rebrand/sumup-packaging-range-blurred.webp",
       "/images/02_sumup-retail-rebrand/sumup-retail-grid-teaser.mp4",
       "/images/02_sumup-retail-rebrand/sumup-tag-construction.mp4",
@@ -65,17 +60,13 @@ export const cases = [
     // Keep collage card sizes; show full media inside (no crop)
     containImages: [
       "/images/02_sumup-retail-rebrand/sumup-colour-hierarchy-blurred.webp",
-      "/images/02_sumup-retail-rebrand/sumup-retail-brand-guidelines.webp",
       "/images/02_sumup-retail-rebrand/sumup-digital-retail-system.webp",
       "/images/02_sumup-retail-rebrand/sumup-register-leaflet.webp",
       "/images/02_sumup-retail-rebrand/sumup-packaging-range-blurred.webp",
-      "/images/02_sumup-retail-rebrand/sumup-brand-guidelines.webp",
       "/images/02_sumup-retail-rebrand/sumup-logo-sky.webp",
     ],
     imageTitles: [
       'Colour hierarchy — WIP',
-      'Retail brand guidelines — Production Kit',
-      'Brand guidelines',
       'Register leaflet',
       'Packaging range — layouts',
       'Digital brand pages — overview',

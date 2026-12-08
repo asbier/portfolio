@@ -363,14 +363,14 @@ const MobileCaseView = ({ caseItem }) => {
               {renderMedia(caseItem.detailVideo2, "Detail Video", "", caseItem.detailVideo2Poster, getTitleForUrl(caseItem.detailVideo2))}
             </FadeUp>
           )}
-          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage4) && (
+          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage2) && (
             <FadeUp className="space-y-[0.1875rem] snap-start">
-              {renderMedia(caseItem.detailImage4, "Leaflet", "")}
+              {renderMedia(caseItem.detailImage2, "Register leaflet", "", null, getTitleForUrl(caseItem.detailImage2))}
             </FadeUp>
           )}
-          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage5) && (
+          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage3) && (
             <FadeUp className="space-y-[0.1875rem] snap-start">
-              {renderMedia(caseItem.detailImage5, "Product Range Packaging Differentiation", "")}
+              {renderMedia(caseItem.detailImage3, "Packaging", "", null, getTitleForUrl(caseItem.detailImage3))}
             </FadeUp>
           )}
 
@@ -421,18 +421,6 @@ const MobileCaseView = ({ caseItem }) => {
             </FadeUp>
           )}
 
-          {/* SumUp: Production Kit (+ optional second guidelines) after Approach */}
-          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage2) && (
-            <FadeUp className="space-y-[0.1875rem] snap-start">
-              {renderMedia(caseItem.detailImage2, "Production Kit", "")}
-            </FadeUp>
-          )}
-          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage3) && (
-            <FadeUp className="space-y-[0.1875rem] snap-start">
-              {renderMedia(caseItem.detailImage3, "Brand guidelines", "")}
-            </FadeUp>
-          )}
-
           {/* IMPACT - Solution approach */}
           {caseItem.impact && (
             <FadeUp className="space-y-[0.1875rem] snap-start">
@@ -470,9 +458,9 @@ const MobileCaseView = ({ caseItem }) => {
           )}
 
           {/* SumUp: digital brand pages overview after Impact */}
-          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage6) && (
+          {caseItem.mobileVideoFirst && showMobileMedia(caseItem.detailImage4) && (
             <FadeUp className="space-y-[0.1875rem] snap-start">
-              {renderMedia(caseItem.detailImage6, "Digital brand pages — overview", "")}
+              {renderMedia(caseItem.detailImage4, "Digital brand pages — overview", "", null, getTitleForUrl(caseItem.detailImage4))}
             </FadeUp>
           )}
 
